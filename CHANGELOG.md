@@ -1,3 +1,7 @@
+# v0.1.1.2
+
+- Support Hasql 2.2.
+
 # v0.1.1.1
 
 - Added support for Hasql 2.1.
